@@ -1,6 +1,6 @@
 # Automações FELEN
 
-Projetos desenvolvidos para organizar e automatizar o dia a dia da FELEN, minha empresa de acessórios para crochê e tricô produzidos em impressão 3D e vendidos na Shopee e no TikTok Shop.
+Projetos desenvolvidos para organizar e automatizar o dia a dia da FELEN, minha empresa de acessórios produzidos em impressão 3D e vendidos na Shopee e no TikTok Shop.
 
 ## Sistema de preços e vendas
 **Propósito:** saber o custo e o lucro real de cada produto.
