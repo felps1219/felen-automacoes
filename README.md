@@ -2,6 +2,14 @@
 
 Projetos desenvolvidos para organizar e automatizar o dia a dia da FELEN, minha empresa de acessórios produzidos em impressão 3D e vendidos na Shopee e no TikTok Shop.
 
+## Sobre o projeto
+
+A FELEN é um pequeno negócio em que a mesma equipe produz, anuncia, vende e envia os produtos. Com o aumento dos pedidos, tarefas manuais como calcular preços, controlar vendas, emitir notas, acompanhar anúncios e produzir conteúdo passaram a tomar um tempo que deveria ir para a produção.
+
+Este repositório documenta as soluções criadas para esses problemas. Cada uma partiu de uma necessidade real da operação: entender o processo, definir as regras de negócio, escolher a tecnologia, testar no dia a dia e ajustar. Algumas viraram ferramentas, outras rotinas padronizadas, e algumas permanecem como protótipos.
+
+O objetivo é reduzir trabalho repetitivo, diminuir erros e apoiar decisões com dados de custo e desempenho. O código-fonte não faz parte deste repositório.
+
 ## Sistema de preços e vendas
 **Propósito:** saber o custo e o lucro real de cada produto.
 
